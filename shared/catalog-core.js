@@ -154,3 +154,7 @@ for(const p of productRecords){
  p.identifiers.tcgplayerProductId=id;
 }
 const productById=new Map(productRecords.map(p=>[p.id,p]));
+
+/* Release data is separate from market and retailer price inputs. */
+for(const p of productRecords){const r=CATALOG_ADDITION_META[p.set+"|"+p.name]?.release;if(!r)continue;p.release=r;if(r.set==="Black Bolt & White Flare"){addRetailerOffer(p,{retailer:"Best Buy",amount:59.99,url:r.source,retailerSku:"6671618",availability:"coming-soon",observedAt:"2026-12-01",matchMethod:"retailerSku"});}}
+function releaseStatusMarkup(p,escape){const r=p?.release;if(!r)return "";const today=new Date().toISOString().slice(0,10);const status=today<r.date?"COMING SOON":(Date.parse(today)-Date.parse(r.date)<=30*86400000?"NEW":"RELEASED");const price=(v)=>"$"+v.toFixed(2);return '<div class="release-line" style="margin:6px 0;font-size:12px"><strong>'+status+'</strong> · <a href="'+escape(r.dateSource||r.source)+'" target="_blank" rel="noopener noreferrer">'+escape(r.date)+'</a> · '+escape(r.dateConfidence||"Reported release")+(r.listPrice!=null?' · <a href="'+escape(r.priceSource)+'" target="_blank" rel="noopener noreferrer">Reported list '+price(r.listPrice)+'</a>':'')+(r.preorder!=null?' · <a href="'+escape(r.preorderSource)+'" target="_blank" rel="noopener noreferrer">Listed preorder '+price(r.preorder)+'</a> (availability varies)':'')+(r.presale!=null?' · <a href="'+escape(r.presaleSource)+'" target="_blank" rel="noopener noreferrer">Unverified presale market '+price(r.presale)+'</a> ('+escape(r.presaleDate)+')':'')+'</div>';}

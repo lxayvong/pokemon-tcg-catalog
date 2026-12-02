@@ -246,7 +246,7 @@ function renderBrowse(){
    check=p.pricing.market?.reportedAt,kind=p.pricing.market?.verified?"Verified snapshot":"Reference / unverified";
   return '<article class="product"><div class="product-head"><div class="product-art">'+imageFor(p)+'</div>'+
    '<div class="product-copy"><div class="set">'+safe(p.set)+'</div><h3>'+safe(p.name)+'</h3>'+
-   '<div class="tagline">'+safe(p.type)+' · '+plural(p.packCount,"pack")+'</div>'+
+   releaseStatusMarkup(p,safe)+'<div class="tagline">'+safe(p.type)+' · '+plural(p.packCount,"pack")+'</div>'+
    '<div class="price-line"><span><small>TCGplayer market</small><br><strong>'+money(market)+'</strong></span>'+
    '<span>'+marketLink(p)+'</span></div>'+
    '<div class="tagline">'+safe(kind)+(check?" · checked "+safe(check):"")+'</div></div></div>'+

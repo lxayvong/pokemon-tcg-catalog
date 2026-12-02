@@ -853,6 +853,126 @@
       "set": "Prismatic Evolutions",
       "name": "Super-Premium Collection",
       "tcgplayerProductId": "622770"
+    },
+    {
+      "id": "ptcg:flowing-fists:booster-box",
+      "set": "Flowing Fists",
+      "name": "Booster Box",
+      "tcgplayerProductId": null
+    },
+    {
+      "id": "ptcg:flowing-fists:elite-trainer-box",
+      "set": "Flowing Fists",
+      "name": "Elite Trainer Box",
+      "tcgplayerProductId": null
+    },
+    {
+      "id": "ptcg:flowing-fists:booster-bundle",
+      "set": "Flowing Fists",
+      "name": "Booster Bundle",
+      "tcgplayerProductId": null
+    },
+    {
+      "id": "ptcg:flowing-fists:3-pack-blister",
+      "set": "Flowing Fists",
+      "name": "3-Pack Blister",
+      "tcgplayerProductId": null
+    },
+    {
+      "id": "ptcg:flowing-fists:checklane-blister",
+      "set": "Flowing Fists",
+      "name": "Checklane Blister",
+      "tcgplayerProductId": null
+    },
+    {
+      "id": "ptcg:flowing-fists:sleeved-booster-pack-random-art",
+      "set": "Flowing Fists",
+      "name": "Sleeved Booster Pack (Random Art)",
+      "tcgplayerProductId": null
+    },
+    {
+      "id": "ptcg:flowing-fists:pokemon-center-etb",
+      "set": "Flowing Fists",
+      "name": "Pokémon Center ETB",
+      "tcgplayerProductId": null
+    },
+    {
+      "id": "ptcg:flowing-fists:build-battle-box",
+      "set": "Flowing Fists",
+      "name": "Build & Battle Box",
+      "tcgplayerProductId": null
+    },
+    {
+      "id": "ptcg:flowing-fists:single-pack-blister-tynamo",
+      "set": "Flowing Fists",
+      "name": "Single Pack Blister (Tynamo)",
+      "tcgplayerProductId": null
+    },
+    {
+      "id": "ptcg:flowing-fists:booster-pack",
+      "set": "Flowing Fists",
+      "name": "Booster Pack",
+      "tcgplayerProductId": null
+    },
+    {
+      "id": "ptcg:flowing-fists:premium-checklane-blister-armarouge",
+      "set": "Flowing Fists",
+      "name": "Premium Checklane Blister (Armarouge)",
+      "tcgplayerProductId": null
+    },
+    {
+      "id": "ptcg:flowing-fists:premium-checklane-blister-bastiodon",
+      "set": "Flowing Fists",
+      "name": "Premium Checklane Blister (Bastiodon)",
+      "tcgplayerProductId": null
+    },
+    {
+      "id": "ptcg:flowing-fists:premium-checklane-blister-primarina",
+      "set": "Flowing Fists",
+      "name": "Premium Checklane Blister (Primarina)",
+      "tcgplayerProductId": null
+    },
+    {
+      "id": "ptcg:flowing-fists:premium-checklane-blister-silvally",
+      "set": "Flowing Fists",
+      "name": "Premium Checklane Blister (Silvally)",
+      "tcgplayerProductId": null
+    },
+    {
+      "id": "ptcg:black-bolt-white-flare:unova-heavy-hitters-premium-collection",
+      "set": "Black Bolt & White Flare",
+      "name": "Unova Heavy Hitters Premium Collection",
+      "tcgplayerProductId": null
+    },
+    {
+      "id": "ptcg:pokemon-valentine-s-2027:valentine-s-box",
+      "set": "Pokémon Valentine's 2027",
+      "name": "Valentine's Box",
+      "tcgplayerProductId": null
+    },
+    {
+      "id": "ptcg:pokemon-day-2027:collection",
+      "set": "Pokémon Day 2027",
+      "name": "Collection",
+      "tcgplayerProductId": null
+    },
+    {
+      "id": "ptcg:wonderful-waters:mini-tin",
+      "set": "Wonderful Waters",
+      "name": "Mini Tin",
+      "tcgplayerProductId": null
+    },
+    {
+      "id": "ptcg:mega-rayquaza-ex:premium-tournament-collection",
+      "set": "Mega Rayquaza ex",
+      "name": "Premium Tournament Collection",
+      "tcgplayerProductId": null
+    },
+    {
+      "id": "ptcg:mega-greninja-ex:league-battle-deck",
+      "set": "Mega Greninja ex",
+      "name": "League Battle Deck",
+      "tcgplayerProductId": null
     }
   ]
 }
