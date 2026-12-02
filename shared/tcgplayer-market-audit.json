@@ -1,8 +1,8 @@
 {
   "asOf": "2026-12-01",
   "upstreamUpdated": "2026-12-01T20:05:31+0000",
-  "catalogProducts": 142,
-  "groupsScanned": 26,
+  "catalogProducts": 162,
+  "groupsScanned": 27,
   "matched": [
     {
       "id": "ptcg:evolving-skies:booster-box",
@@ -735,6 +735,42 @@
       "market": 250.23,
       "productId": "622770",
       "method": "exact-TCGplayer-product-ID"
+    },
+    {
+      "id": "ptcg:flowing-fists:booster-box",
+      "market": 206.74,
+      "productId": "735045",
+      "method": "exact-full-product-title"
+    },
+    {
+      "id": "ptcg:flowing-fists:elite-trainer-box",
+      "market": 131.48,
+      "productId": "735050",
+      "method": "exact-full-product-title"
+    },
+    {
+      "id": "ptcg:flowing-fists:booster-bundle",
+      "market": 67.68,
+      "productId": "735066",
+      "method": "exact-full-product-title"
+    },
+    {
+      "id": "ptcg:flowing-fists:build-battle-box",
+      "market": 58.72,
+      "productId": "735069",
+      "method": "exact-full-product-title"
+    },
+    {
+      "id": "ptcg:flowing-fists:single-pack-blister-tynamo",
+      "market": 19.98,
+      "productId": "735060",
+      "method": "exact-full-product-title"
+    },
+    {
+      "id": "ptcg:flowing-fists:booster-pack",
+      "market": 17.49,
+      "productId": "735046",
+      "method": "exact-full-product-title"
     }
   ],
   "unmatched": [
@@ -837,11 +873,130 @@
       "id": "ptcg:30th-anniversary-celebration:tin-greninja-ex",
       "set": "30th Anniversary Celebration",
       "name": "Tin: Greninja ex"
+    },
+    {
+      "id": "ptcg:flowing-fists:3-pack-blister",
+      "set": "Flowing Fists",
+      "name": "3-Pack Blister"
+    },
+    {
+      "id": "ptcg:flowing-fists:checklane-blister",
+      "set": "Flowing Fists",
+      "name": "Checklane Blister"
+    },
+    {
+      "id": "ptcg:flowing-fists:sleeved-booster-pack-random-art",
+      "set": "Flowing Fists",
+      "name": "Sleeved Booster Pack (Random Art)"
+    },
+    {
+      "id": "ptcg:flowing-fists:pokemon-center-etb",
+      "set": "Flowing Fists",
+      "name": "Pokémon Center ETB"
+    },
+    {
+      "id": "ptcg:flowing-fists:premium-checklane-blister-armarouge",
+      "set": "Flowing Fists",
+      "name": "Premium Checklane Blister (Armarouge)"
+    },
+    {
+      "id": "ptcg:flowing-fists:premium-checklane-blister-bastiodon",
+      "set": "Flowing Fists",
+      "name": "Premium Checklane Blister (Bastiodon)"
+    },
+    {
+      "id": "ptcg:flowing-fists:premium-checklane-blister-primarina",
+      "set": "Flowing Fists",
+      "name": "Premium Checklane Blister (Primarina)"
+    },
+    {
+      "id": "ptcg:flowing-fists:premium-checklane-blister-silvally",
+      "set": "Flowing Fists",
+      "name": "Premium Checklane Blister (Silvally)"
+    },
+    {
+      "id": "ptcg:black-bolt-white-flare:unova-heavy-hitters-premium-collection",
+      "set": "Black Bolt & White Flare",
+      "name": "Unova Heavy Hitters Premium Collection"
+    },
+    {
+      "id": "ptcg:pokemon-valentine-s-2027:valentine-s-box",
+      "set": "Pokémon Valentine's 2027",
+      "name": "Valentine's Box"
+    },
+    {
+      "id": "ptcg:pokemon-day-2027:collection",
+      "set": "Pokémon Day 2027",
+      "name": "Collection"
+    },
+    {
+      "id": "ptcg:wonderful-waters:mini-tin",
+      "set": "Wonderful Waters",
+      "name": "Mini Tin"
+    },
+    {
+      "id": "ptcg:mega-rayquaza-ex:premium-tournament-collection",
+      "set": "Mega Rayquaza ex",
+      "name": "Premium Tournament Collection"
+    },
+    {
+      "id": "ptcg:mega-greninja-ex:league-battle-deck",
+      "set": "Mega Greninja ex",
+      "name": "League Battle Deck"
     }
   ],
   "ambiguous": [],
-  "matchedCount": 122,
-  "newlyMapped": [],
-  "newlyMappedCount": 0,
-  "catalogFingerprint": "1f7a1e9cf98710465193aa37de35fdb80d167217a7594fdd1740b942ea88c662"
+  "matchedCount": 128,
+  "newlyMapped": [
+    {
+      "id": "ptcg:flowing-fists:booster-box",
+      "tcgplayerProductId": "735045",
+      "method": "exact-full-product-title",
+      "group": "ME07: Flowing Fists",
+      "productName": "Flowing Fists Booster Box",
+      "sourceUrl": "https://www.tcgplayer.com/product/735045/pokemon-me07-flowing-fists-flowing-fists-booster-box"
+    },
+    {
+      "id": "ptcg:flowing-fists:elite-trainer-box",
+      "tcgplayerProductId": "735050",
+      "method": "exact-full-product-title",
+      "group": "ME07: Flowing Fists",
+      "productName": "Flowing Fists Elite Trainer Box",
+      "sourceUrl": "https://www.tcgplayer.com/product/735050/pokemon-me07-flowing-fists-flowing-fists-elite-trainer-box"
+    },
+    {
+      "id": "ptcg:flowing-fists:booster-bundle",
+      "tcgplayerProductId": "735066",
+      "method": "exact-full-product-title",
+      "group": "ME07: Flowing Fists",
+      "productName": "Flowing Fists Booster Bundle",
+      "sourceUrl": "https://www.tcgplayer.com/product/735066/pokemon-me07-flowing-fists-flowing-fists-booster-bundle"
+    },
+    {
+      "id": "ptcg:flowing-fists:build-battle-box",
+      "tcgplayerProductId": "735069",
+      "method": "exact-full-product-title",
+      "group": "ME07: Flowing Fists",
+      "productName": "Flowing Fists Build & Battle Box",
+      "sourceUrl": "https://www.tcgplayer.com/product/735069/pokemon-me07-flowing-fists-flowing-fists-build-and-battle-box"
+    },
+    {
+      "id": "ptcg:flowing-fists:single-pack-blister-tynamo",
+      "tcgplayerProductId": "735060",
+      "method": "exact-full-product-title",
+      "group": "ME07: Flowing Fists",
+      "productName": "Flowing Fists Single Pack Blister [Tynamo]",
+      "sourceUrl": "https://www.tcgplayer.com/product/735060/pokemon-me07-flowing-fists-flowing-fists-single-pack-blister-tynamo"
+    },
+    {
+      "id": "ptcg:flowing-fists:booster-pack",
+      "tcgplayerProductId": "735046",
+      "method": "exact-full-product-title",
+      "group": "ME07: Flowing Fists",
+      "productName": "Flowing Fists Booster Pack",
+      "sourceUrl": "https://www.tcgplayer.com/product/735046/pokemon-me07-flowing-fists-flowing-fists-booster-pack"
+    }
+  ],
+  "newlyMappedCount": 6,
+  "catalogFingerprint": "779531536f6a2c716b070757f84dbf0ffd0471e9a628c5b6ef83b7ffe00f2434"
 }

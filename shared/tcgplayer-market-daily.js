@@ -554,6 +554,66 @@ const TCGPLAYER_DAILY_PRICES={
     "tcgplayerProductId": "242444",
     "upstreamBuild": "2026-12-01T20:05:31+0000"
   },
+  "ptcg:flowing-fists:booster-box": {
+    "amount": 206.74,
+    "checkedAt": "2026-12-01",
+    "matchMethod": "exact-full-product-title",
+    "reportedAt": "2026-12-01",
+    "source": "TCGplayer Market Price via TCGCSV daily mirror",
+    "sourceUrl": "https://www.tcgplayer.com/product/735045/pokemon-me07-flowing-fists-flowing-fists-booster-box",
+    "tcgplayerProductId": "735045",
+    "upstreamBuild": "2026-12-01T20:05:31+0000"
+  },
+  "ptcg:flowing-fists:booster-bundle": {
+    "amount": 67.68,
+    "checkedAt": "2026-12-01",
+    "matchMethod": "exact-full-product-title",
+    "reportedAt": "2026-12-01",
+    "source": "TCGplayer Market Price via TCGCSV daily mirror",
+    "sourceUrl": "https://www.tcgplayer.com/product/735066/pokemon-me07-flowing-fists-flowing-fists-booster-bundle",
+    "tcgplayerProductId": "735066",
+    "upstreamBuild": "2026-12-01T20:05:31+0000"
+  },
+  "ptcg:flowing-fists:booster-pack": {
+    "amount": 17.49,
+    "checkedAt": "2026-12-01",
+    "matchMethod": "exact-full-product-title",
+    "reportedAt": "2026-12-01",
+    "source": "TCGplayer Market Price via TCGCSV daily mirror",
+    "sourceUrl": "https://www.tcgplayer.com/product/735046/pokemon-me07-flowing-fists-flowing-fists-booster-pack",
+    "tcgplayerProductId": "735046",
+    "upstreamBuild": "2026-12-01T20:05:31+0000"
+  },
+  "ptcg:flowing-fists:build-battle-box": {
+    "amount": 58.72,
+    "checkedAt": "2026-12-01",
+    "matchMethod": "exact-full-product-title",
+    "reportedAt": "2026-12-01",
+    "source": "TCGplayer Market Price via TCGCSV daily mirror",
+    "sourceUrl": "https://www.tcgplayer.com/product/735069/pokemon-me07-flowing-fists-flowing-fists-build-and-battle-box",
+    "tcgplayerProductId": "735069",
+    "upstreamBuild": "2026-12-01T20:05:31+0000"
+  },
+  "ptcg:flowing-fists:elite-trainer-box": {
+    "amount": 131.48,
+    "checkedAt": "2026-12-01",
+    "matchMethod": "exact-full-product-title",
+    "reportedAt": "2026-12-01",
+    "source": "TCGplayer Market Price via TCGCSV daily mirror",
+    "sourceUrl": "https://www.tcgplayer.com/product/735050/pokemon-me07-flowing-fists-flowing-fists-elite-trainer-box",
+    "tcgplayerProductId": "735050",
+    "upstreamBuild": "2026-12-01T20:05:31+0000"
+  },
+  "ptcg:flowing-fists:single-pack-blister-tynamo": {
+    "amount": 19.98,
+    "checkedAt": "2026-12-01",
+    "matchMethod": "exact-full-product-title",
+    "reportedAt": "2026-12-01",
+    "source": "TCGplayer Market Price via TCGCSV daily mirror",
+    "sourceUrl": "https://www.tcgplayer.com/product/735060/pokemon-me07-flowing-fists-flowing-fists-single-pack-blister-tynamo",
+    "tcgplayerProductId": "735060",
+    "upstreamBuild": "2026-12-01T20:05:31+0000"
+  },
   "ptcg:fusion-strike:booster-box": {
     "amount": 994.36,
     "checkedAt": "2026-12-01",

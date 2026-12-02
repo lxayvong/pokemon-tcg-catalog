@@ -2334,3 +2334,9 @@
 {"id":"ptcg:twilight-masquerade:booster-bundle","date":"2026-12-01","amount":80.5,"tcgplayerProductId":"543852","matchMethod":"exact-TCGplayer-product-ID","upstreamBuild":"2026-12-01T20:05:31+0000"}
 {"id":"ptcg:twilight-masquerade:elite-trainer-box","date":"2026-12-01","amount":104.45,"tcgplayerProductId":"543845","matchMethod":"exact-TCGplayer-product-ID","upstreamBuild":"2026-12-01T20:05:31+0000"}
 {"id":"ptcg:twilight-masquerade:pokemon-center-etb","date":"2026-12-01","amount":179.16,"tcgplayerProductId":"543844","matchMethod":"exact-TCGplayer-product-ID","upstreamBuild":"2026-12-01T20:05:31+0000"}
+{"id":"ptcg:flowing-fists:booster-box","date":"2026-12-01","amount":206.74,"tcgplayerProductId":"735045","matchMethod":"exact-full-product-title","upstreamBuild":"2026-12-01T20:05:31+0000"}
+{"id":"ptcg:flowing-fists:booster-bundle","date":"2026-12-01","amount":67.68,"tcgplayerProductId":"735066","matchMethod":"exact-full-product-title","upstreamBuild":"2026-12-01T20:05:31+0000"}
+{"id":"ptcg:flowing-fists:booster-pack","date":"2026-12-01","amount":17.49,"tcgplayerProductId":"735046","matchMethod":"exact-full-product-title","upstreamBuild":"2026-12-01T20:05:31+0000"}
+{"id":"ptcg:flowing-fists:build-battle-box","date":"2026-12-01","amount":58.72,"tcgplayerProductId":"735069","matchMethod":"exact-full-product-title","upstreamBuild":"2026-12-01T20:05:31+0000"}
+{"id":"ptcg:flowing-fists:elite-trainer-box","date":"2026-12-01","amount":131.48,"tcgplayerProductId":"735050","matchMethod":"exact-full-product-title","upstreamBuild":"2026-12-01T20:05:31+0000"}
+{"id":"ptcg:flowing-fists:single-pack-blister-tynamo","date":"2026-12-01","amount":19.98,"tcgplayerProductId":"735060","matchMethod":"exact-full-product-title","upstreamBuild":"2026-12-01T20:05:31+0000"}
