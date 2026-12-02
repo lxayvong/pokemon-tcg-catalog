@@ -40,6 +40,32 @@ ALIASES = {
     "Perfect Order": ["ME03"],
 }
 
+HISTORY = ROOT / "shared/tcgplayer-market-history.jsonl"
+
+def append_market_history(output, history_path=None):
+    """Retain one immutable observation per catalog ID and source date."""
+    path = history_path or HISTORY
+    seen = set()
+    if path.exists():
+        for line in path.read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                row = json.loads(line)
+                seen.add((row["id"], row["date"]))
+    rows = []
+    for product_id, quote in sorted(output.items()):
+        key = (product_id, quote["reportedAt"])
+        if key in seen:
+            continue
+        rows.append({"id": product_id, "date": quote["reportedAt"],
+                     "amount": quote["amount"], "tcgplayerProductId": quote["tcgplayerProductId"],
+                     "matchMethod": quote["matchMethod"], "upstreamBuild": quote["upstreamBuild"]})
+        seen.add(key)
+    if rows:
+        with path.open("a", encoding="utf-8") as stream:
+            for row in rows:
+                stream.write(json.dumps(row, ensure_ascii=False, separators=(",", ":")) + "\\n")
+    return len(rows)
+
 def fetch_json(path):
     url = BASE + path
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/json"})
@@ -244,6 +270,7 @@ def main():
         REPORT.write_text(json.dumps(audit, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         print("STOP: no market-price matches. Retaining prior catalog snapshot.", file=sys.stderr)
         return 3
+    print(f"Appended {append_market_history(output)} historical observations.")
     new_data = json.dumps(output, ensure_ascii=False, sort_keys=True, indent=2)
     if newly_mapped:
         existing_document = json.loads(CATALOG.read_text(encoding="utf-8"))
