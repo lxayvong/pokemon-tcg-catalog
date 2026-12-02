@@ -30,12 +30,15 @@ jobs:
         uses: actions/checkout@v4
         with:
           persist-credentials: true
+          fetch-depth: 0
       - name: Configure Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: Validate upstream date and no-duplicate logic
         run: python -m unittest discover -s tests -p 'test_tcg_market_dates.py' -v
+      - name: Recover historical market observations from Git history
+        run: python scripts/backfill_market_history.py
       - name: Pull exact TCGplayer Market Price records
         run: |
           EXPECTED="${{ github.event.inputs.market_date }}"
@@ -48,7 +51,8 @@ jobs:
           fi
       - name: Commit actual verified price results
         run: |
-          if git diff --quiet -- shared/tcgplayer-market-daily.js shared/tcgplayer-market-audit.json shared/catalog-price-map.json; then
+          git add shared/tcgplayer-market-history.jsonl shared/tcgplayer-market-daily.js shared/tcgplayer-market-audit.json shared/catalog-price-map.json
+          if git diff --cached --quiet; then
             echo "No updated prices returned."
             exit 0
           fi
