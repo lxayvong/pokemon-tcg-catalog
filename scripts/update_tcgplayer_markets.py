@@ -63,7 +63,7 @@ def append_market_history(output, history_path=None):
     if rows:
         with path.open("a", encoding="utf-8") as stream:
             for row in rows:
-                stream.write(json.dumps(row, ensure_ascii=False, separators=(",", ":")) + "\\n")
+                stream.write(json.dumps(row, ensure_ascii=False, separators=(",", ":")) + "\n")
     return len(rows)
 
 def fetch_json(path):
