@@ -1,9 +1,9 @@
 /* Offline catalog shell only. Google Sheets and Apps Script are NEVER cached.
    The app requires online access before displaying or editing shared wish lists. */
-const CACHE_NAME="tcg-android-shell-v7";
+const CACHE_NAME="tcg-android-shell-v8";
 const SHELL=[
- "./","./index.html","./app.css?v=2","./app.js?v=2",
- "../shared/catalog-core.js?v=shared-price2","../shared/pricing-refresh.js?v=pricing4","../shared/tcgplayer-market-daily.js?v=daily1","./manifest.webmanifest",
+ "./","./index.html","./app.css?v=2","./app.js?v=3",
+ "../shared/market-history.js?v=1","../shared/catalog-core.js?v=tcgcsv-20261113-123products","../shared/pricing-refresh.js?v=20261117-greninja-deck1","../shared/tcgplayer-market-daily.js?v=tcgcsv-20261113-123products","./manifest.webmanifest",
  "./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable-512.png",
  "../catalog-schema.js","../catalog-additions.js","../market-and-packs.js",
  "../product-matcher.js","../deal-advisor.js","../catalog-research-20261112.js",

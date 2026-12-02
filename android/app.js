@@ -221,6 +221,15 @@ function marketLink(p){const ref=goodUrl(p.pricing.market?.sourceUrl)||
  (p.identifiers.tcgplayerProductId?"https://www.tcgplayer.com/product/"+encodeURIComponent(p.identifiers.tcgplayerProductId):null);
  return ref?'<a class="market-link" href="'+safe(ref)+'" target="_blank" rel="noopener">Market source ↗</a>':
  '<span class="tagline">Market source unverified</span>';}
+function marketHistoryMarkup(id){
+ const history=window.PokemonMarketHistory?.get(id);
+ if(!history)return '<div class="tagline">Market history unavailable</div>';
+ return '<div class="product-meta" style="display:flex;gap:10px;flex-wrap:wrap">'+[7,14,30].map(n=>{
+  const t=history["trend"+n];
+  const change=t.changePct==null?"": " · "+(t.changePct>0?"+":"")+t.changePct.toFixed(1)+"%";
+  return '<span>'+n+'d avg '+money(t.average)+' ('+t.count+'/'+n+' days)'+change+'</span>';
+ }).join("")+'</div>';
+}
 function renderBrowse(){
  const query=state.query.trim().toLowerCase();
  let matches=products.filter(p=>(!query||(p.set+" "+p.name+" "+p.type).toLowerCase().includes(query))&&
@@ -241,7 +250,7 @@ function renderBrowse(){
    '<div class="price-line"><span><small>TCGplayer market</small><br><strong>'+money(market)+'</strong></span>'+
    '<span>'+marketLink(p)+'</span></div>'+
    '<div class="tagline">'+safe(kind)+(check?" · checked "+safe(check):"")+'</div></div></div>'+
-   '<div class="product-footer"><div class="product-meta"><span>MSRP '+money(retail)+'</span>'+
+   marketHistoryMarkup(p.id)+'<div class="product-footer"><div class="product-meta"><span>MSRP '+money(retail)+'</span>'+
    (best?'<span>Store '+safe(best.retailer)+' '+money(best.amount)+'</span>':"")+'</div>'+
    '<button class="product-add '+(inList?"saved":!list?"need-list":"")+'" type="button" data-add="'+safe(p.id)+'">'+
    (inList?"✓ In list":list?"＋ Add":"Select list")+'</button></div></article>';
@@ -326,6 +335,8 @@ function wire(){
 }
 function init(){
  state.maxProducts=products.length;setupFilters();wire();
+ window.addEventListener("pokemon-market-history-loaded",()=>{for(const p of products){window.PokemonMarketHistory.apply(p,window.PokemonMarketHistory.get(p.id));const row=scoredRows.find(x=>x.id===p.id);if(row)row.market=p.pricing.market?.amount??null;}renderHeader();renderBrowse();});
+ void window.PokemonMarketHistory.load();
  const route=location.hash.slice(1);selectTab(["browse","wishlist","settings"].includes(route)?route:"browse");
  if("serviceWorker" in navigator)window.addEventListener("load",()=>{
   navigator.serviceWorker.register("./service-worker.js",{scope:"./"}).catch(e=>console.warn("Service worker not installed",e));
