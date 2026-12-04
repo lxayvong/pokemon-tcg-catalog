@@ -15,7 +15,7 @@ const listById=id=>state.lists.find(x=>x.id===id);
 const active=()=>listById(state.selected);
 const products=productRecords;
 const scoredRows=products.map(p=>({id:p.id,set:p.set,name:p.name,type:p.type,
- packs:p.packCount,market:p.pricing.market?.amount??null,msrp:p.pricing.msrp?.amount??null}));
+ packs:p.packCount,market:p.pricing.market?.amount??null,msrp:retailerBenchmark(p)}));
 const goodUrl=url=>typeof url==="string"&&/^https:\/\//i.test(url)?url:null;
 function message(text,error=false){
  const el=$("toast");el.textContent=text;el.dataset.error=String(error);el.hidden=false;
@@ -106,7 +106,7 @@ function saveItem(p){
  return {productId:p.id,set:p.set,name:p.name,type:p.type,packs:p.packCount,
   image:goodUrl(p.images?.[0]?.url),contents:p.contents?.description||"",
   contentsConfidence:p.contents?.verified?"Verified description":"Catalog reference",
-  snapshot:{savedAt:stamp(),msrp:p.pricing?.msrp?.amount??null,market:p.pricing?.market?.amount??null,
+  snapshot:{savedAt:stamp(),msrp:retailerBenchmark(p),market:p.pricing?.market?.amount??null,
    marketDate:p.pricing?.market?.reportedAt??null,
    retailerPrices:(p.offers||[]).map(x=>({retailer:x.retailer,amount:x.amount,url:x.url,observedAt:x.observedAt})),
    observedPrice:null,ratings:{inv:rating.inv||5,col:rating.col||5,rip:rating.rip||5,
@@ -241,7 +241,7 @@ function renderBrowse(){
  $("results-count").textContent=plural(matches.length,"product");
  const list=active(),added=new Set(list?.items.map(x=>x.productId)||[]);
  $("products").innerHTML=matches.length?matches.map(p=>{
-  const inList=added.has(p.id),market=p.pricing.market?.amount,retail=p.pricing.msrp?.amount,
+  const inList=added.has(p.id),market=p.pricing.market?.amount,retail=retailerBenchmark(p),
    best=(p.offers||[]).filter(x=>Number.isFinite(x.amount)).sort((a,b)=>a.amount-b.amount)[0],
    check=p.pricing.market?.reportedAt,kind=p.pricing.market?.verified?"Verified snapshot":"Reference / unverified";
   return '<article class="product"><div class="product-head"><div class="product-art">'+imageFor(p)+'</div>'+
@@ -250,7 +250,7 @@ function renderBrowse(){
    '<div class="price-line"><span><small>TCGplayer market</small><br><strong>'+money(market)+'</strong></span>'+
    '<span>'+marketLink(p)+'</span></div>'+
    '<div class="tagline">'+safe(kind)+(check?" · checked "+safe(check):"")+'</div></div></div>'+
-   marketHistoryMarkup(p.id)+'<div class="product-footer"><div class="product-meta"><span>MSRP '+money(retail)+'</span>'+
+   marketHistoryMarkup(p.id)+'<div class="product-footer"><div class="product-meta"><span>Retail benchmark '+money(retail)+'</span>'+
    (best?'<span>Store '+safe(best.retailer)+' '+money(best.amount)+'</span>':"")+'</div>'+
    '<button class="product-add '+(inList?"saved":!list?"need-list":"")+'" type="button" data-add="'+safe(p.id)+'">'+
    (inList?"✓ In list":list?"＋ Add":"Select list")+'</button></div></article>';
@@ -267,7 +267,7 @@ function renderWishlist(){
   return '<article class="list-card" data-item="'+safe(x.productId)+'"><div class="list-top"><div class="list-image">'+
    (img?'<img loading="lazy" src="'+safe(img)+'" alt="'+safe(name)+'">':'▣')+'</div><div><h3>'+safe(name)+'</h3>'+
    '<small>'+safe(x.set||p?.set||"Unknown set")+'</small><div class="list-prices"><span>Market <b>'+money(x.snapshot?.market??p?.pricing.market?.amount)+'</b></span>'+
-   '<span>MSRP <b>'+money(x.snapshot?.msrp??p?.pricing.msrp?.amount)+'</b></span></div></div></div>'+
+   '<span>Retail benchmark <b>'+money(retailerBenchmark(p)??x.snapshot?.msrp)+'</b></span></div></div></div>'+
    '<div class="list-controls"><label>Quantity<input type="number" min="1" max="9999" inputmode="numeric" data-field="quantity" value="'+safe(x.quantity||1)+'"></label>'+
    '<label>Target price ($)<input type="number" min="0" step=".01" inputmode="decimal" placeholder="Optional" data-field="desiredPrice" value="'+safe(x.desiredPrice??"")+'"></label>'+
    '<label style="grid-column:1/-1">Notes<textarea data-field="notes" placeholder="Add a note">'+safe(x.notes||"")+'</textarea></label></div>'+

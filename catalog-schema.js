@@ -28,3 +28,9 @@ function addRetailerOffer(product,offer){
  if(!offer.matchMethod||!["upc","manufacturerSku","retailerSku","manual-verified"].includes(offer.matchMethod))throw Error("Offer requires a verified match method");
  product.offers.push({retailer:offer.retailer,retailerSku:offer.retailerSku||null,amount:offer.amount,currency:"USD",url:offer.url,observedAt:offer.observedAt,availability:offer.availability||"unknown",matchMethod:offer.matchMethod});
 }
+
+/* Documented first-party retail offers are independent of stock availability. */
+function retailerBenchmark(product){
+ const offers=(product?.offers||[]).filter(o=>Number.isFinite(o.amount)&&o.amount>0&&o.url&&o.observedAt&&o.matchMethod&&RETAILERS.includes(o.retailer));
+ return offers.reduce((min,o)=>min===null||o.amount<min?o.amount:min,null);
+}
