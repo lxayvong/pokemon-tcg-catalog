@@ -2,7 +2,7 @@
   "asOf": "2026-12-04",
   "upstreamUpdated": "2026-12-04T20:04:43+0000",
   "catalogProducts": 162,
-  "groupsScanned": 27,
+  "groupsScanned": 29,
   "matched": [
     {
       "id": "ptcg:evolving-skies:booster-box",
@@ -777,6 +777,12 @@
       "market": 17.49,
       "productId": "735046",
       "method": "exact-TCGplayer-product-ID"
+    },
+    {
+      "id": "ptcg:black-bolt-white-flare:unova-heavy-hitters-premium-collection",
+      "market": 112.51,
+      "productId": "668632",
+      "method": "exact-TCGplayer-product-ID"
     }
   ],
   "unmatched": [
@@ -916,11 +922,6 @@
       "name": "Premium Checklane Blister (Silvally)"
     },
     {
-      "id": "ptcg:black-bolt-white-flare:unova-heavy-hitters-premium-collection",
-      "set": "Black Bolt & White Flare",
-      "name": "Unova Heavy Hitters Premium Collection"
-    },
-    {
       "id": "ptcg:pokemon-valentine-s-2027:valentine-s-box",
       "set": "Pokémon Valentine's 2027",
       "name": "Valentine's Box"
@@ -947,8 +948,8 @@
     }
   ],
   "ambiguous": [],
-  "matchedCount": 129,
+  "matchedCount": 130,
   "newlyMapped": [],
   "newlyMappedCount": 0,
-  "catalogFingerprint": "779531536f6a2c716b070757f84dbf0ffd0471e9a628c5b6ef83b7ffe00f2434"
+  "catalogFingerprint": "07bdb8636c77c256ccacd3cdffdbee126bd87702d853a0aeedeb08d207e4049a"
 }

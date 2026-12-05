@@ -334,6 +334,16 @@ const TCGPLAYER_DAILY_PRICES={
     "tcgplayerProductId": "666909",
     "upstreamBuild": "2026-12-04T20:04:43+0000"
   },
+  "ptcg:black-bolt-white-flare:unova-heavy-hitters-premium-collection": {
+    "amount": 112.51,
+    "checkedAt": "2026-12-04",
+    "matchMethod": "exact-TCGplayer-product-ID",
+    "reportedAt": "2026-12-04",
+    "source": "TCGplayer Market Price via TCGCSV daily mirror",
+    "sourceUrl": "https://www.tcgplayer.com/product/668632/pokemon-sv-black-bolt-unova-heavy-hitters-premium-collection",
+    "tcgplayerProductId": "668632",
+    "upstreamBuild": "2026-12-04T20:04:43+0000"
+  },
   "ptcg:brilliant-stars:booster-box": {
     "amount": 592.64,
     "checkedAt": "2026-12-04",

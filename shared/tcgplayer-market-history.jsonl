@@ -2597,3 +2597,4 @@
 {"id":"ptcg:twilight-masquerade:booster-bundle","date":"2026-12-04","amount":80.83,"tcgplayerProductId":"543852","matchMethod":"exact-TCGplayer-product-ID","upstreamBuild":"2026-12-04T20:04:43+0000"}
 {"id":"ptcg:twilight-masquerade:elite-trainer-box","date":"2026-12-04","amount":104.6,"tcgplayerProductId":"543845","matchMethod":"exact-TCGplayer-product-ID","upstreamBuild":"2026-12-04T20:04:43+0000"}
 {"id":"ptcg:twilight-masquerade:pokemon-center-etb","date":"2026-12-04","amount":178.96,"tcgplayerProductId":"543844","matchMethod":"exact-TCGplayer-product-ID","upstreamBuild":"2026-12-04T20:04:43+0000"}
+{"id":"ptcg:black-bolt-white-flare:unova-heavy-hitters-premium-collection","date":"2026-12-04","amount":112.51,"tcgplayerProductId":"668632","matchMethod":"exact-TCGplayer-product-ID","upstreamBuild":"2026-12-04T20:04:43+0000"}
