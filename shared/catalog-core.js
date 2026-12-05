@@ -273,3 +273,6 @@ for(const [id,url,source] of [
  p.images=[{url,source,verified:id!=="ptcg:flowing-fists:checklane-blister"}];
  productImages[p.set+"|"+p.name]=url;
 }
+
+/* Exact TCGplayer identity for Unova Heavy Hitters; retain existing catalog ID. */
+{const p=productById.get("ptcg:black-bolt-white-flare:unova-heavy-hitters-premium-collection");if(p)p.identifiers.tcgplayerProductId="668632";}

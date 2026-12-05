@@ -29,6 +29,7 @@ BASE = "https://tcgcsv.com"
 USER_AGENT = "PokemonCatalogPriceSync/1.0 (GitHub lxayvong/pokemon-tcg-catalog)"
 REQUEST_SLEEP = .20
 ALIASES = {
+    "Black Bolt & White Flare": ["Black Bolt", "White Flare"],
     "30th Anniversary Celebration": ["30th Celebration", "30th Anniversary", "ME: 30th Celebration"],
     "Pokémon 151": ["151", "Scarlet & Violet 151", "SV: Scarlet & Violet 151", "SV 151"],
     "Mega Evolution": ["ME01", "ME: Mega Evolution"],
