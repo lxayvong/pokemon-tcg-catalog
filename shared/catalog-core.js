@@ -165,3 +165,111 @@ for(const [name,retailer,amount,sku,model,availability,url] of [["Elite Trainer 
  p.identifiers.retailerSkus[retailer]=sku;if(model)p.identifiers.manufacturerSku=model;
  if(!p.offers.some(o=>o.retailer===retailer&&o.retailerSku===sku&&o.observedAt==="2026-12-04"))addRetailerOffer(p,{retailer,amount,url,retailerSku:sku,availability,observedAt:"2026-12-04",matchMethod:"retailerSku"});
 }
+
+/* Packaging references checked 2026-12-05; only fill missing image mappings. */
+for(const [id,url,source] of [
+  [
+    "ptcg:flowing-fists:booster-box",
+    "https://margin.win/assets/prices/flowing-fists/735045-s.webp",
+    "TCGplayer packaging via Margin"
+  ],
+  [
+    "ptcg:flowing-fists:elite-trainer-box",
+    "https://margin.win/assets/prices/flowing-fists/735050-s.webp",
+    "TCGplayer packaging via Margin"
+  ],
+  [
+    "ptcg:flowing-fists:booster-bundle",
+    "https://margin.win/assets/prices/flowing-fists/735066-s.webp",
+    "TCGplayer packaging via Margin"
+  ],
+  [
+    "ptcg:flowing-fists:3-pack-blister",
+    "https://margin.win/assets/prices/flowing-fists/735058-s.webp",
+    "TCGplayer packaging via Margin"
+  ],
+  [
+    "ptcg:flowing-fists:checklane-blister",
+    "https://margin.win/assets/prices/flowing-fists/735060-s.webp",
+    "TCGplayer packaging via Margin (representative Tynamo artwork)"
+  ],
+  [
+    "ptcg:flowing-fists:sleeved-booster-pack-random-art",
+    "https://margin.win/assets/prices/flowing-fists/735047-s.webp",
+    "TCGplayer packaging via Margin"
+  ],
+  [
+    "ptcg:flowing-fists:pokemon-center-etb",
+    "https://margin.win/assets/prices/flowing-fists/735049-s.webp",
+    "TCGplayer packaging via Margin"
+  ],
+  [
+    "ptcg:flowing-fists:build-battle-box",
+    "https://margin.win/assets/prices/flowing-fists/735069-s.webp",
+    "TCGplayer packaging via Margin"
+  ],
+  [
+    "ptcg:flowing-fists:single-pack-blister-tynamo",
+    "https://margin.win/assets/prices/flowing-fists/735060-s.webp",
+    "TCGplayer packaging via Margin"
+  ],
+  [
+    "ptcg:flowing-fists:booster-pack",
+    "https://margin.win/assets/prices/flowing-fists/735046-s.webp",
+    "TCGplayer packaging via Margin"
+  ],
+  [
+    "ptcg:flowing-fists:premium-checklane-blister-armarouge",
+    "https://margin.win/assets/prices/flowing-fists/735064-s.webp",
+    "TCGplayer packaging via Margin"
+  ],
+  [
+    "ptcg:flowing-fists:premium-checklane-blister-bastiodon",
+    "https://margin.win/assets/prices/flowing-fists/735062-s.webp",
+    "TCGplayer packaging via Margin"
+  ],
+  [
+    "ptcg:flowing-fists:premium-checklane-blister-primarina",
+    "https://margin.win/assets/prices/flowing-fists/735063-s.webp",
+    "TCGplayer packaging via Margin"
+  ],
+  [
+    "ptcg:flowing-fists:premium-checklane-blister-silvally",
+    "https://margin.win/assets/prices/flowing-fists/735065-s.webp",
+    "TCGplayer packaging via Margin"
+  ],
+  [
+    "ptcg:mega-greninja-ex:league-battle-deck",
+    "https://www.monzaptcg.com/assets/releases/mega-greninja-ex-league-battle-deck/box.webp",
+    "MonZap official packaging reference"
+  ],
+  [
+    "ptcg:black-bolt-white-flare:unova-heavy-hitters-premium-collection",
+    "https://bfasset.costco-static.com/U447IH35/as/bmtxppjzkbw6fgq7r6sxhp/4000412722-894__1?auto=webp&format=jpg",
+    "Costco product image"
+  ],
+  [
+    "ptcg:pokemon-valentine-s-2027:valentine-s-box",
+    "https://k4dp47x1e3mnpayg.public.blob.vercel-storage.com/production/d8ce12c1-ec3c-4707-ac0b-2273094dc705/release-a2972d6d78df4c1c.webp",
+    "CardWire release packaging"
+  ],
+  [
+    "ptcg:pokemon-day-2027:collection",
+    "https://k4dp47x1e3mnpayg.public.blob.vercel-storage.com/production/064c4b1c-7006-4c2a-aafa-4b79a5b16dd2/release-698534eb03649595.webp",
+    "CardWire release packaging"
+  ],
+  [
+    "ptcg:wonderful-waters:mini-tin",
+    "https://k4dp47x1e3mnpayg.public.blob.vercel-storage.com/production/4a10e9b3-6d99-4e21-9778-54efca09084b/release-9530dd227a7d220f.webp",
+    "CardWire assortment packaging"
+  ],
+  [
+    "ptcg:mega-rayquaza-ex:premium-tournament-collection",
+    "https://k4dp47x1e3mnpayg.public.blob.vercel-storage.com/production/50f7c397-476a-4b94-880f-86aac2dc20bc/release-2b8c57a8fb8aa319.webp",
+    "CardWire release packaging"
+  ]
+]){
+ const p=productById.get(id);if(!p||p.images.some(i=>i.url))continue;
+ p.images=[{url,source,verified:id!=="ptcg:flowing-fists:checklane-blister"}];
+ productImages[p.set+"|"+p.name]=url;
+}
