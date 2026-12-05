@@ -245,8 +245,8 @@ for(const [id,url,source] of [
   ],
   [
     "ptcg:black-bolt-white-flare:unova-heavy-hitters-premium-collection",
-    "https://bfasset.costco-static.com/U447IH35/as/bmtxppjzkbw6fgq7r6sxhp/4000412722-894__1?auto=webp&format=jpg",
-    "Costco product image"
+    "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/ebdde4d2-ad19-47d8-affe-a6c79fd1037e.png;maxHeight=1920;maxWidth=900?format=webp",
+    "Best Buy SKU 6671618 product image; visually checked 2026-12-05"
   ],
   [
     "ptcg:pokemon-valentine-s-2027:valentine-s-box",
