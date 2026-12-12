@@ -1,12 +1,12 @@
 {
-  "asOf": "2026-12-10",
-  "upstreamUpdated": "2026-12-10T20:05:21+0000",
+  "asOf": "2026-12-11",
+  "upstreamUpdated": "2026-12-11T20:06:12+0000",
   "catalogProducts": 162,
   "groupsScanned": 29,
   "matched": [
     {
       "id": "ptcg:evolving-skies:booster-box",
-      "market": 2247.48,
+      "market": 2243.12,
       "productId": "242436",
       "method": "exact-TCGplayer-product-ID"
     },
@@ -18,73 +18,73 @@
     },
     {
       "id": "ptcg:pokemon-151:booster-bundle",
-      "market": 162.68,
+      "market": 173.85,
       "productId": "502000",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:pokemon-151:elite-trainer-box",
-      "market": 484.49,
+      "market": 484.69,
       "productId": "503313",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:pokemon-151:blooming-waters",
-      "market": 317.12,
+      "market": 317.24,
       "productId": "609597",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:pokemon-151:ultra-premium-collection",
-      "market": 812.73,
+      "market": 806.09,
       "productId": "502005",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:prismatic-evolutions:elite-trainer-box",
-      "market": 126.79,
+      "market": 125.95,
       "productId": "593355",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:prismatic-evolutions:booster-bundle",
-      "market": 71.01,
+      "market": 71.78,
       "productId": "600518",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:crown-zenith:elite-trainer-box",
-      "market": 352.16,
+      "market": 352.23,
       "productId": "453470",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:crown-zenith:sea-sky-collection",
-      "market": 384.09,
+      "market": 387.09,
       "productId": "563307",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:surging-sparks:booster-box",
-      "market": 304.42,
+      "market": 306.73,
       "productId": "565606",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:surging-sparks:elite-trainer-box",
-      "market": 128.05,
+      "market": 128.92,
       "productId": "565630",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:twilight-masquerade:booster-box",
-      "market": 335.12,
+      "market": 338.03,
       "productId": "543846",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:twilight-masquerade:elite-trainer-box",
-      "market": 109.05,
+      "market": 109.29,
       "productId": "543845",
       "method": "exact-TCGplayer-product-ID"
     },
@@ -102,49 +102,49 @@
     },
     {
       "id": "ptcg:brilliant-stars:booster-box",
-      "market": 634.69,
+      "market": 636.25,
       "productId": "256141",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:delta-reign:booster-box",
-      "market": 179.84,
+      "market": 165.51,
       "productId": "712094",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:delta-reign:booster-bundle",
-      "market": 36.48,
+      "market": 35.99,
       "productId": "712097",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:delta-reign:elite-trainer-box",
-      "market": 72.56,
+      "market": 69.81,
       "productId": "712102",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:delta-reign:pokemon-center-etb",
-      "market": 140.42,
+      "market": 142.43,
       "productId": "712104",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:phantasmal-flames:booster-box",
-      "market": 360.84,
+      "market": 362.9,
       "productId": "654137",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:phantasmal-flames:elite-trainer-box",
-      "market": 150.34,
+      "market": 151.12,
       "productId": "654136",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:shrouded-fable:elite-trainer-box",
-      "market": 106.91,
+      "market": 106.34,
       "productId": "552999",
       "method": "exact-TCGplayer-product-ID"
     },
@@ -156,109 +156,109 @@
     },
     {
       "id": "ptcg:30th-anniversary-celebration:booster-bundle",
-      "market": 62.81,
+      "market": 61.85,
       "productId": "704171",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:30th-anniversary-celebration:elite-trainer-box",
-      "market": 122.75,
+      "market": 82.78,
       "productId": "704143",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:30th-anniversary-celebration:pokemon-center-etb",
-      "market": 262.11,
+      "market": 265.6,
       "productId": "704144",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:30th-anniversary-celebration:knock-out-collection",
-      "market": 19.06,
+      "market": 20.14,
       "productId": "704152",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:30th-anniversary-celebration:poster-collection",
-      "market": 29.67,
+      "market": 29.57,
       "productId": "704153",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:30th-anniversary-celebration:tech-sticker-lucario",
-      "market": 31.93,
+      "market": 31.81,
       "productId": "704146",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:30th-anniversary-celebration:tech-sticker-alolan-exeggutor",
-      "market": 29.45,
+      "market": 29.74,
       "productId": "704145",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:30th-anniversary-celebration:greninja-ex-box",
-      "market": 45.2,
+      "market": 44.76,
       "productId": "704168",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:30th-anniversary-celebration:sylveon-ex-box",
-      "market": 45.78,
+      "market": 45.03,
       "productId": "704155",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:30th-anniversary-celebration:binder-collection",
-      "market": 47.91,
+      "market": 47.83,
       "productId": "704169",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:30th-anniversary-celebration:ditto-premium-collection",
-      "market": 80.47,
+      "market": 77.28,
       "productId": "704189",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:30th-anniversary-celebration:figure-collection-mew",
-      "market": 54.07,
+      "market": 49.79,
       "productId": "704193",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:30th-anniversary-celebration:figure-collection-mewtwo",
-      "market": 56.12,
+      "market": 54.77,
       "productId": "704194",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:30th-anniversary-celebration:upc-day",
-      "market": 294.82,
+      "market": 291.37,
       "productId": "704190",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:30th-anniversary-celebration:upc-night",
-      "market": 318.28,
+      "market": 315.98,
       "productId": "704191",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:pokemon-151:poster-collection",
-      "market": 75.58,
+      "market": 75.81,
       "productId": "502001",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:pokemon-151:binder-collection",
-      "market": 206.06,
+      "market": 205.74,
       "productId": "502004",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:pokemon-151:alakazam-ex-collection",
-      "market": 114.45,
+      "market": 114.83,
       "productId": "502006",
       "method": "exact-TCGplayer-product-ID"
     },
@@ -276,25 +276,25 @@
     },
     {
       "id": "ptcg:prismatic-evolutions:poster-collection",
-      "market": 35.99,
+      "market": 35.96,
       "productId": "593359",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:prismatic-evolutions:binder-collection",
-      "market": 100.84,
+      "market": 100.6,
       "productId": "593356",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:surging-sparks:booster-bundle-retail",
-      "market": 62.95,
+      "market": 62.91,
       "productId": "679564",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:surging-sparks:pokemon-center-etb",
-      "market": 228.97,
+      "market": 229.27,
       "productId": "565632",
       "method": "exact-TCGplayer-product-ID"
     },
@@ -312,19 +312,19 @@
     },
     {
       "id": "ptcg:stellar-crown:elite-trainer-box",
-      "market": 141.53,
+      "market": 142.19,
       "productId": "557350",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:stellar-crown:booster-bundle",
-      "market": 74.31,
+      "market": 74.33,
       "productId": "557345",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:shrouded-fable:booster-bundle",
-      "market": 55.65,
+      "market": 55.68,
       "productId": "553031",
       "method": "exact-TCGplayer-product-ID"
     },
@@ -348,145 +348,145 @@
     },
     {
       "id": "ptcg:lost-origin:elite-trainer-box",
-      "market": 214.81,
+      "market": 214.99,
       "productId": "277335",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:fusion-strike:elite-trainer-box",
-      "market": 334.62,
+      "market": 303.95,
       "productId": "247671",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:brilliant-stars:elite-trainer-box",
-      "market": 168.96,
+      "market": 169.64,
       "productId": "256138",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:mega-evolution:booster-box",
-      "market": 293.52,
+      "market": 295.24,
       "productId": "644298",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:mega-evolution:pokemon-center-etb-mega-lucario",
-      "market": 191.43,
+      "market": 191.68,
       "productId": "644282",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:mega-evolution:booster-bundle",
-      "market": 64.12,
+      "market": 62.72,
       "productId": "644362",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:mega-evolution:build-battle-box",
-      "market": 61.77,
+      "market": 61.73,
       "productId": "644363",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:phantasmal-flames:pokemon-center-etb",
-      "market": 235.96,
+      "market": 236.13,
       "productId": "654135",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:phantasmal-flames:booster-bundle",
-      "market": 84.68,
+      "market": 85.07,
       "productId": "654160",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:phantasmal-flames:build-battle-box",
-      "market": 64.93,
+      "market": 65.02,
       "productId": "662725",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:perfect-order:booster-box",
-      "market": 172.93,
+      "market": 174.26,
       "productId": "672394",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:perfect-order:elite-trainer-box",
-      "market": 62.73,
+      "market": 61.66,
       "productId": "672401",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:perfect-order:pokemon-center-etb",
-      "market": 110.47,
+      "market": 111.03,
       "productId": "672404",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:perfect-order:booster-bundle",
-      "market": 37.04,
+      "market": 36.29,
       "productId": "672396",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:perfect-order:build-battle-box",
-      "market": 33.95,
+      "market": 33.75,
       "productId": "672400",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:chaos-rising:booster-box",
-      "market": 173.75,
+      "market": 173.83,
       "productId": "684444",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:chaos-rising:elite-trainer-box",
-      "market": 68.31,
+      "market": 69.12,
       "productId": "684450",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:chaos-rising:pokemon-center-etb",
-      "market": 116.07,
+      "market": 115.38,
       "productId": "684452",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:chaos-rising:booster-bundle",
-      "market": 38.61,
+      "market": 40.22,
       "productId": "684456",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:chaos-rising:build-battle-box",
-      "market": 31.35,
+      "market": 30.8,
       "productId": "684454",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:pitch-black:booster-box",
-      "market": 176.75,
+      "market": 169.1,
       "productId": "692939",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:pitch-black:elite-trainer-box",
-      "market": 73.83,
+      "market": 76.88,
       "productId": "692947",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:pitch-black:pokemon-center-etb",
-      "market": 112.8,
+      "market": 112.58,
       "productId": "692949",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:pitch-black:booster-bundle",
-      "market": 41.79,
+      "market": 41.55,
       "productId": "692942",
       "method": "exact-TCGplayer-product-ID"
     },
@@ -498,67 +498,67 @@
     },
     {
       "id": "ptcg:delta-reign:build-battle-box",
-      "market": 33.42,
+      "market": 33.37,
       "productId": "712101",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:ascended-heroes:elite-trainer-box",
-      "market": 132.4,
+      "market": 133.65,
       "productId": "668496",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:ascended-heroes:pokemon-center-etb",
-      "market": 296.94,
+      "market": 297.77,
       "productId": "668497",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:ascended-heroes:booster-bundle",
-      "market": 72.75,
+      "market": 75.75,
       "productId": "668541",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:ascended-heroes:premium-poster-collection-mega-lucario",
-      "market": 120.28,
+      "market": 120.05,
       "productId": "668536",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:ascended-heroes:premium-poster-collection-mega-gardevoir",
-      "market": 113.21,
+      "market": 112.27,
       "productId": "668537",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:ascended-heroes:first-partners-deluxe-pin-collection",
-      "market": 52.47,
+      "market": 52.39,
       "productId": "672391",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:ascended-heroes:mega-meganium-ex-box",
-      "market": 43.98,
+      "market": 44.26,
       "productId": "672733",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:ascended-heroes:mega-emboar-ex-box",
-      "market": 43.27,
+      "market": 43.12,
       "productId": "672734",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:ascended-heroes:mega-feraligatr-ex-box",
-      "market": 43.75,
+      "market": 43.51,
       "productId": "672735",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:mega-greninja-ex:premium-collection",
-      "market": 47.45,
+      "market": 47.15,
       "productId": "690660",
       "method": "exact-TCGplayer-product-ID"
     },
@@ -570,19 +570,19 @@
     },
     {
       "id": "ptcg:mega-zygarde-ex:premium-collection",
-      "market": 46.97,
+      "market": 46.29,
       "productId": "682939",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:mega-charizard-x-ex:ultra-premium-collection",
-      "market": 222.63,
+      "market": 223.19,
       "productId": "654213",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:ascended-heroes:erika-collection",
-      "market": 27.3,
+      "market": 27.35,
       "productId": "666906",
       "method": "exact-TCGplayer-product-ID"
     },
@@ -594,7 +594,7 @@
     },
     {
       "id": "ptcg:pokemon-day-2026:collection",
-      "market": 36.93,
+      "market": 36.3,
       "productId": "668590",
       "method": "exact-TCGplayer-product-ID"
     },
@@ -606,67 +606,67 @@
     },
     {
       "id": "ptcg:prismatic-evolutions:lucario-ex-tyranitar-ex-premium-collection-sam-s-club",
-      "market": 187.8,
+      "market": 187.57,
       "productId": "648365",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:mega-evolution:elite-trainer-box-mega-lucario",
-      "market": 126.37,
+      "market": 126.9,
       "productId": "648394",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:mega-evolution:elite-trainer-box-mega-gardevoir",
-      "market": 120.21,
+      "market": 120.18,
       "productId": "644279",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:mega-evolution:pokemon-center-etb-mega-gardevoir",
-      "market": 179.28,
+      "market": 181.34,
       "productId": "648415",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:mega-evolution:enhanced-booster-box",
-      "market": 270.69,
+      "market": 270.94,
       "productId": "644300",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:30th-anniversary-celebration:battle-deck-espeon-ex",
-      "market": 24.14,
+      "market": 22.81,
       "productId": "704187",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:30th-anniversary-celebration:battle-deck-umbreon-ex",
-      "market": 26.79,
+      "market": 25.31,
       "productId": "704188",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:evolving-skies:elite-trainer-box-flareon-jolteon-umbreon-leafeon",
-      "market": 505.03,
+      "market": 504.71,
       "productId": "242434",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:surging-sparks:booster-bundle-lgs",
-      "market": 72.83,
+      "market": 72.79,
       "productId": "565629",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:ascended-heroes:tech-sticker-collection-charmander",
-      "market": 31.03,
+      "market": 30.97,
       "productId": "666908",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:ascended-heroes:tech-sticker-collection-gastly",
-      "market": 29.98,
+      "market": 29.94,
       "productId": "666909",
       "method": "exact-TCGplayer-product-ID"
     },
@@ -678,7 +678,7 @@
     },
     {
       "id": "ptcg:prismatic-evolutions:tech-sticker-collection-glaceon",
-      "market": 39.24,
+      "market": 39.43,
       "productId": "593451",
       "method": "exact-TCGplayer-product-ID"
     },
@@ -690,19 +690,19 @@
     },
     {
       "id": "ptcg:crown-zenith:galarian-articuno-tin",
-      "market": 153.87,
+      "market": 154.78,
       "productId": "475628",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:crown-zenith:galarian-zapdos-tin",
-      "market": 145.79,
+      "market": 145.63,
       "productId": "475630",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:crown-zenith:galarian-moltres-tin",
-      "market": 156.32,
+      "market": 156.44,
       "productId": "475629",
       "method": "exact-TCGplayer-product-ID"
     },
@@ -720,37 +720,37 @@
     },
     {
       "id": "ptcg:30th-anniversary-celebration:mini-tin-umbreon",
-      "market": 24.93,
+      "market": 24.56,
       "productId": "704182",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:miscellaneous-cards-products:cynthia-s-garchomp-ex-premium-collection",
-      "market": 54.85,
+      "market": 54.36,
       "productId": "625952",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:prismatic-evolutions:super-premium-collection",
-      "market": 240.68,
+      "market": 231.52,
       "productId": "622770",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:flowing-fists:booster-box",
-      "market": 170.6,
+      "market": 168.62,
       "productId": "735045",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:flowing-fists:elite-trainer-box",
-      "market": 86.84,
+      "market": 82.8,
       "productId": "735050",
       "method": "exact-TCGplayer-product-ID"
     },
     {
       "id": "ptcg:flowing-fists:booster-bundle",
-      "market": 48.99,
+      "market": 46.29,
       "productId": "735066",
       "method": "exact-TCGplayer-product-ID"
     },
@@ -762,7 +762,7 @@
     },
     {
       "id": "ptcg:flowing-fists:single-pack-blister-tynamo",
-      "market": 19.6,
+      "market": 19.49,
       "productId": "735060",
       "method": "exact-TCGplayer-product-ID"
     },
@@ -774,7 +774,7 @@
     },
     {
       "id": "ptcg:black-bolt-white-flare:unova-heavy-hitters-premium-collection",
-      "market": 116.66,
+      "market": 113.7,
       "productId": "668632",
       "method": "exact-TCGplayer-product-ID"
     },
@@ -782,7 +782,7 @@
       "id": "ptcg:pokemon-day-2027:collection",
       "market": 49.9,
       "productId": "736404",
-      "method": "exact-full-product-title"
+      "method": "exact-TCGplayer-product-ID"
     }
   ],
   "unmatched": [
@@ -949,16 +949,7 @@
   ],
   "ambiguous": [],
   "matchedCount": 130,
-  "newlyMapped": [
-    {
-      "id": "ptcg:pokemon-day-2027:collection",
-      "tcgplayerProductId": "736404",
-      "method": "exact-full-product-title",
-      "group": "Miscellaneous Cards & Products",
-      "productName": "Pokemon Day 2027 Collection",
-      "sourceUrl": "https://www.tcgplayer.com/product/736404/pokemon-miscellaneous-cards-and-products-pokemon-day-2027-collection"
-    }
-  ],
-  "newlyMappedCount": 1,
+  "newlyMapped": [],
+  "newlyMappedCount": 0,
   "catalogFingerprint": "396a7cf3fd585cf8d2c3ab376e7d772ca23e785740a5b5d90bb8949ce471acd9"
 }
