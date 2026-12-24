@@ -442,3 +442,154 @@ for(const r of RELEASE_CATALOG){
  if(!CATALOG_ADDITIONS.some(p=>p.set===r.set&&p.name===r.name))CATALOG_ADDITIONS.push({set:r.set,name:r.name,type:r.type,packs:r.packs,source:r.source});
  CATALOG_ADDITION_META[key]={...CATALOG_ADDITION_META[key],description:r.description,release:r};
 }
+
+/* 2026-12-23: audited Black Bolt / White Flare retail configurations. Mixed products have one canonical record. */
+for(const r of [
+  {
+    "set": "White Flare",
+    "name": "Elite Trainer Box",
+    "type": "ETB",
+    "packs": 9,
+    "date": "2025-07-18",
+    "source": "https://press.pokemon.com/en-AU/Pokemon-Reveals-New-Split-Expansion-Launching-Soon-for-the-Pokemon-Tra",
+    "description": "9 × White Flare booster packs."
+  },
+  {
+    "set": "White Flare",
+    "name": "Pokémon Center ETB",
+    "type": "PC ETB",
+    "packs": 11,
+    "date": "2025-07-18",
+    "source": "https://www.pokeguardian.com/2490337_scarlet-violet-black-bolt-and-scarlet-violet-white-flare-officially-revealed-as-split-expansion-for-pokemon-tcg-international-release",
+    "description": "11 × White Flare booster packs."
+  },
+  {
+    "set": "White Flare",
+    "name": "Binder Collection",
+    "type": "Collection",
+    "packs": 5,
+    "date": "2025-07-18",
+    "source": "https://press.pokemon.com/en-AU/Pokemon-Reveals-New-Split-Expansion-Launching-Soon-for-the-Pokemon-Tra",
+    "description": "5 × White Flare booster packs."
+  },
+  {
+    "set": "White Flare",
+    "name": "Tech Sticker Collection",
+    "type": "Collection",
+    "packs": 3,
+    "date": "2025-08-01",
+    "source": "https://press.pokemon.com/en-AU/Pokemon-Reveals-New-Split-Expansion-Launching-Soon-for-the-Pokemon-Tra",
+    "description": "3 × White Flare booster packs."
+  },
+  {
+    "set": "White Flare",
+    "name": "Booster Bundle",
+    "type": "Booster Bundle",
+    "packs": 6,
+    "date": "2025-08-22",
+    "source": "https://press.pokemon.com/en-AU/Pokemon-Reveals-New-Split-Expansion-Launching-Soon-for-the-Pokemon-Tra",
+    "description": "6 × White Flare booster packs."
+  },
+  {
+    "set": "White Flare",
+    "name": "Booster Pack",
+    "type": "Booster Pack",
+    "packs": 1,
+    "date": "2025-07-18",
+    "source": "https://press.pokemon.com/en-AU/Pokemon-Reveals-New-Split-Expansion-Launching-Soon-for-the-Pokemon-Tra",
+    "description": "1 × White Flare booster packs."
+  },
+  {
+    "set": "Black Bolt",
+    "name": "Elite Trainer Box",
+    "type": "ETB",
+    "packs": 9,
+    "date": "2025-07-18",
+    "source": "https://press.pokemon.com/en-AU/Pokemon-Reveals-New-Split-Expansion-Launching-Soon-for-the-Pokemon-Tra",
+    "description": "9 × Black Bolt booster packs."
+  },
+  {
+    "set": "Black Bolt",
+    "name": "Pokémon Center ETB",
+    "type": "PC ETB",
+    "packs": 11,
+    "date": "2025-07-18",
+    "source": "https://www.pokeguardian.com/2490337_scarlet-violet-black-bolt-and-scarlet-violet-white-flare-officially-revealed-as-split-expansion-for-pokemon-tcg-international-release",
+    "description": "11 × Black Bolt booster packs."
+  },
+  {
+    "set": "Black Bolt",
+    "name": "Binder Collection",
+    "type": "Collection",
+    "packs": 5,
+    "date": "2025-07-18",
+    "source": "https://press.pokemon.com/en-AU/Pokemon-Reveals-New-Split-Expansion-Launching-Soon-for-the-Pokemon-Tra",
+    "description": "5 × Black Bolt booster packs."
+  },
+  {
+    "set": "Black Bolt",
+    "name": "Tech Sticker Collection",
+    "type": "Collection",
+    "packs": 3,
+    "date": "2025-08-01",
+    "source": "https://press.pokemon.com/en-AU/Pokemon-Reveals-New-Split-Expansion-Launching-Soon-for-the-Pokemon-Tra",
+    "description": "3 × Black Bolt booster packs."
+  },
+  {
+    "set": "Black Bolt",
+    "name": "Booster Bundle",
+    "type": "Booster Bundle",
+    "packs": 6,
+    "date": "2025-08-22",
+    "source": "https://press.pokemon.com/en-AU/Pokemon-Reveals-New-Split-Expansion-Launching-Soon-for-the-Pokemon-Tra",
+    "description": "6 × Black Bolt booster packs."
+  },
+  {
+    "set": "Black Bolt",
+    "name": "Booster Pack",
+    "type": "Booster Pack",
+    "packs": 1,
+    "date": "2025-07-18",
+    "source": "https://press.pokemon.com/en-AU/Pokemon-Reveals-New-Split-Expansion-Launching-Soon-for-the-Pokemon-Tra",
+    "description": "1 × Black Bolt booster packs."
+  },
+  {
+    "set": "Black Bolt & White Flare",
+    "name": "Unova Mini Tin",
+    "type": "Tin",
+    "packs": 2,
+    "date": "2025-07-18",
+    "source": "https://press.pokemon.com/en-AU/Pokemon-Reveals-New-Split-Expansion-Launching-Soon-for-the-Pokemon-Tra",
+    "description": "1 White Flare + 1 Black Bolt booster; artwork varies."
+  },
+  {
+    "set": "Black Bolt & White Flare",
+    "name": "Unova Poster Collection",
+    "type": "Collection",
+    "packs": 4,
+    "date": "2025-07-18",
+    "source": "https://press.pokemon.com/en-AU/Pokemon-Reveals-New-Split-Expansion-Launching-Soon-for-the-Pokemon-Tra",
+    "description": "2 White Flare + 2 Black Bolt boosters, poster and three promos."
+  },
+  {
+    "set": "Black Bolt & White Flare",
+    "name": "Unova Victini Illustration Collection",
+    "type": "Collection",
+    "packs": 4,
+    "date": "2025-08-01",
+    "source": "https://press.pokemon.com/en-AU/Pokemon-Reveals-New-Split-Expansion-Launching-Soon-for-the-Pokemon-Tra",
+    "description": "2 White Flare + 2 Black Bolt boosters and Victini promos."
+  },
+  {
+    "set": "White Flare",
+    "name": "Binder & Unova Poster Collection (Sam's Club)",
+    "type": "Collection",
+    "packs": 9,
+    "source": "https://www.samsclub.com/ip/pokemon-binder-poster-collection-booster-packs/19167901992",
+    "description": "7 White Flare + 2 Black Bolt boosters; binder, poster and three promos."
+  }
+]){
+ const key=r.set+'|'+r.name;
+ if(!CATALOG_ADDITIONS.some(p=>p.set===r.set&&p.name===r.name)) CATALOG_ADDITIONS.push({set:r.set,name:r.name,type:r.type,packs:r.packs,source:r.source});
+ CATALOG_ADDITION_META[key]={...CATALOG_ADDITION_META[key],description:r.description,...(r.date&&r.set!=="Black Bolt & White Flare"?{release:r}:{})};
+}
