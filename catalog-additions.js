@@ -814,3 +814,99 @@ for(const r of [
  CATALOG_ADDITION_META[key]={...meta,tcgplayer:String(r.id),image:'https://tcgplayer-cdn.tcgplayer.com/product/'+r.id+'_400w.jpg',...(r.msrp!=null?{msrp:r.msrp}:{}),...(r.description?{description:r.description}:{}),marketSnapshot:{amount:r.market,observedAt:'2026-12-23',source:'https://pokemondatabase.com/card/sets/'+(r.set==='White Flare'?'whiteflare':'blackbolt')+'/sealed/'}};
 }
 CATALOG_ADDITION_META['Black Bolt & White Flare|Unova Mini Tin']={...CATALOG_ADDITION_META['Black Bolt & White Flare|Unova Mini Tin'],msrp:9.99};
+
+/* Factory case/display quantities confirmed against TCGplayer packaging listings. */
+for(const r of [
+  {
+    "set": "White Flare",
+    "name": "Booster Bundle Case",
+    "packs": 150,
+    "description": "25 booster bundles",
+    "id": 630697,
+    "market": 2459.65
+  },
+  {
+    "set": "White Flare",
+    "name": "Booster Bundle Display",
+    "packs": 60,
+    "description": "10 booster bundles",
+    "id": 630698,
+    "market": 1801.03
+  },
+  {
+    "set": "White Flare",
+    "name": "Elite Trainer Box Case",
+    "packs": 90,
+    "description": "10 standard ETBs",
+    "id": 630693,
+    "market": 1744.97
+  },
+  {
+    "set": "White Flare",
+    "name": "Binder Collection Case",
+    "packs": 30,
+    "description": "6 binder collections",
+    "id": 630694,
+    "market": 449.99
+  },
+  {
+    "set": "Black Bolt",
+    "name": "Booster Bundle Case",
+    "packs": 150,
+    "description": "25 booster bundles",
+    "id": 630432,
+    "market": 2906.09
+  },
+  {
+    "set": "Black Bolt",
+    "name": "Booster Bundle Display",
+    "packs": 60,
+    "description": "10 booster bundles",
+    "id": 630433,
+    "market": 1860.55
+  },
+  {
+    "set": "Black Bolt",
+    "name": "Elite Trainer Box Case",
+    "packs": 90,
+    "description": "10 standard ETBs",
+    "id": 630690,
+    "market": 1795.4
+  },
+  {
+    "set": "Black Bolt",
+    "name": "Binder Collection Case",
+    "packs": 30,
+    "description": "6 binder collections",
+    "id": 630429,
+    "market": 441.5
+  },
+  {
+    "set": "Black Bolt & White Flare",
+    "name": "Unova Mini Tin Display Case",
+    "packs": 64,
+    "description": "4 displays of 8 tins; 32 packs of each expansion.",
+    "id": 630447,
+    "market": 1102.5
+  },
+  {
+    "set": "Black Bolt & White Flare",
+    "name": "Unova Victini Illustration Collection Case",
+    "packs": 24,
+    "description": "6 collections; 12 packs of each expansion.",
+    "id": 649220,
+    "market": 507.19
+  },
+  {
+    "set": "Black Bolt & White Flare",
+    "name": "Unova Poster Collection Case",
+    "packs": 24,
+    "description": "6 collections; 12 packs of each expansion.",
+    "id": 630613,
+    "market": 286.09
+  }
+]){
+ const key=r.set+'|'+r.name,source='https://www.tcgplayer.com/product/'+r.id;
+ if(!CATALOG_ADDITIONS.some(p=>p.set===r.set&&p.name===r.name)) CATALOG_ADDITIONS.push({set:r.set,name:r.name,type:r.name.endsWith('Display')?'Display':'Case',packs:r.packs,source});
+ CATALOG_ADDITION_META[key]={...CATALOG_ADDITION_META[key],description:r.description,tcgplayer:String(r.id),image:'https://tcgplayer-cdn.tcgplayer.com/product/'+r.id+'_400w.jpg',marketSnapshot:{amount:r.market,observedAt:'2026-12-23',source:'https://pokemondatabase.com/card/sets/'+(r.set==='White Flare'?'whiteflare':'blackbolt')+'/sealed/'}};
+}
