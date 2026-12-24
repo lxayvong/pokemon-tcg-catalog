@@ -593,3 +593,224 @@ for(const r of [
  if(!CATALOG_ADDITIONS.some(p=>p.set===r.set&&p.name===r.name)) CATALOG_ADDITIONS.push({set:r.set,name:r.name,type:r.type,packs:r.packs,source:r.source});
  CATALOG_ADDITION_META[key]={...CATALOG_ADDITION_META[key],description:r.description,...(r.date&&r.set!=="Black Bolt & White Flare"?{release:r}:{})};
 }
+
+/* 2026-12-23: exact TCGplayer IDs and CDN images, MSRP from TCGplayer seller guide; market snapshots observed via Pokémon Database (upstream quote date unavailable). */
+for(const r of [
+  {
+    "set": "White Flare",
+    "name": "Elite Trainer Box",
+    "id": 630689,
+    "market": 142.72,
+    "msrp": 49.99
+  },
+  {
+    "set": "White Flare",
+    "name": "Pokémon Center ETB",
+    "id": 630688,
+    "market": 240.57,
+    "msrp": 59.99
+  },
+  {
+    "set": "White Flare",
+    "name": "Booster Bundle",
+    "id": 630696,
+    "market": 90.99,
+    "msrp": 26.94
+  },
+  {
+    "set": "White Flare",
+    "name": "Binder Collection",
+    "id": 630695,
+    "market": 77.07,
+    "msrp": 29.99
+  },
+  {
+    "set": "White Flare",
+    "name": "Tech Sticker Collection",
+    "id": 630700,
+    "market": 46.35,
+    "msrp": 14.99
+  },
+  {
+    "set": "White Flare",
+    "name": "Booster Pack",
+    "id": 630699,
+    "market": 13.2,
+    "msrp": null
+  },
+  {
+    "set": "White Flare",
+    "name": "Binder & Unova Poster Collection (Sam's Club)",
+    "id": 685927,
+    "market": 123.11,
+    "msrp": null
+  },
+  {
+    "set": "Black Bolt",
+    "name": "Elite Trainer Box",
+    "id": 630686,
+    "market": 153.27,
+    "msrp": 49.99
+  },
+  {
+    "set": "Black Bolt",
+    "name": "Pokémon Center ETB",
+    "id": 630687,
+    "market": 260.89,
+    "msrp": 59.99
+  },
+  {
+    "set": "Black Bolt",
+    "name": "Booster Bundle",
+    "id": 630431,
+    "market": 97.37,
+    "msrp": 26.94
+  },
+  {
+    "set": "Black Bolt",
+    "name": "Binder Collection",
+    "id": 630430,
+    "market": 79.1,
+    "msrp": 29.99
+  },
+  {
+    "set": "Black Bolt",
+    "name": "Tech Sticker Collection",
+    "id": 630614,
+    "market": 51.1,
+    "msrp": 14.99
+  },
+  {
+    "set": "Black Bolt",
+    "name": "Booster Pack",
+    "id": 630434,
+    "market": 14.07,
+    "msrp": null
+  },
+  {
+    "set": "Black Bolt",
+    "name": "Binder & Unova Poster Collection (Sam's Club)",
+    "id": 685926,
+    "market": 125.3,
+    "msrp": null,
+    "type": "Collection",
+    "packs": 9,
+    "description": "7 Black Bolt + 2 White Flare boosters; binder, poster and three promos."
+  },
+  {
+    "set": "Black Bolt & White Flare",
+    "name": "Unova Poster Collection",
+    "id": 630612,
+    "market": 35.35,
+    "msrp": 14.99
+  },
+  {
+    "set": "Black Bolt & White Flare",
+    "name": "Unova Victini Illustration Collection",
+    "id": 630615,
+    "market": 70.66,
+    "msrp": 21.99
+  },
+  {
+    "set": "Black Bolt & White Flare",
+    "name": "Unova Heavy Hitters Premium Collection",
+    "id": 668632,
+    "market": 161.85,
+    "msrp": 59.99
+  },
+  {
+    "set": "Black Bolt & White Flare",
+    "name": "Unova Mini Tin (Chandelure & Zorua)",
+    "id": 630439,
+    "market": 37.09,
+    "msrp": 9.99,
+    "type": "Tin",
+    "packs": 2,
+    "description": "1 Black Bolt + 1 White Flare booster; matching artwork."
+  },
+  {
+    "set": "Black Bolt & White Flare",
+    "name": "Unova Mini Tin (Krookodile & Excadrill)",
+    "id": 630440,
+    "market": 32.35,
+    "msrp": 9.99,
+    "type": "Tin",
+    "packs": 2,
+    "description": "1 Black Bolt + 1 White Flare booster; matching artwork."
+  },
+  {
+    "set": "Black Bolt & White Flare",
+    "name": "Unova Mini Tin (Lilligant & Whimsicott)",
+    "id": 630442,
+    "market": 30.79,
+    "msrp": 9.99,
+    "type": "Tin",
+    "packs": 2,
+    "description": "1 Black Bolt + 1 White Flare booster; matching artwork."
+  },
+  {
+    "set": "Black Bolt & White Flare",
+    "name": "Unova Mini Tin (Mienshao & Klinklang)",
+    "id": 630443,
+    "market": 30.4,
+    "msrp": 9.99,
+    "type": "Tin",
+    "packs": 2,
+    "description": "1 Black Bolt + 1 White Flare booster; matching artwork."
+  },
+  {
+    "set": "Black Bolt & White Flare",
+    "name": "Unova Mini Tin (Volcarona & Emolga)",
+    "id": 630441,
+    "market": 30.34,
+    "msrp": 9.99,
+    "type": "Tin",
+    "packs": 2,
+    "description": "1 Black Bolt + 1 White Flare booster; matching artwork."
+  },
+  {
+    "set": "Black Bolt & White Flare",
+    "name": "Unova Mini Tin (Garbodor & Amoonguss)",
+    "id": 630438,
+    "market": 29.22,
+    "msrp": 9.99,
+    "type": "Tin",
+    "packs": 2,
+    "description": "1 Black Bolt + 1 White Flare booster; matching artwork."
+  },
+  {
+    "set": "Black Bolt & White Flare",
+    "name": "Unova Mini Tin (Eelektross & Galvantula)",
+    "id": 630445,
+    "market": 29.2,
+    "msrp": 9.99,
+    "type": "Tin",
+    "packs": 2,
+    "description": "1 Black Bolt + 1 White Flare booster; matching artwork."
+  },
+  {
+    "set": "Black Bolt & White Flare",
+    "name": "Unova Mini Tin (Alomomola & Axew)",
+    "id": 630444,
+    "market": 28.06,
+    "msrp": 9.99,
+    "type": "Tin",
+    "packs": 2,
+    "description": "1 Black Bolt + 1 White Flare booster; matching artwork."
+  },
+  {
+    "set": "Black Bolt & White Flare",
+    "name": "Unova Mini Tin Display",
+    "id": 630446,
+    "market": 252.98,
+    "type": "Tin",
+    "packs": 16,
+    "description": "8 mini tins; 8 Black Bolt + 8 White Flare boosters."
+  }
+]){
+ const key=r.set+'|'+r.name, source='https://www.tcgplayer.com/product/'+r.id;
+ if(r.type&&!CATALOG_ADDITIONS.some(p=>p.set===r.set&&p.name===r.name)) CATALOG_ADDITIONS.push({set:r.set,name:r.name,type:r.type,packs:r.packs,source});
+ const meta=CATALOG_ADDITION_META[key]||{};
+ CATALOG_ADDITION_META[key]={...meta,tcgplayer:String(r.id),image:'https://tcgplayer-cdn.tcgplayer.com/product/'+r.id+'_400w.jpg',...(r.msrp!=null?{msrp:r.msrp}:{}),...(r.description?{description:r.description}:{}),marketSnapshot:{amount:r.market,observedAt:'2026-12-23',source:'https://pokemondatabase.com/card/sets/'+(r.set==='White Flare'?'whiteflare':'blackbolt')+'/sealed/'}};
+}
+CATALOG_ADDITION_META['Black Bolt & White Flare|Unova Mini Tin']={...CATALOG_ADDITION_META['Black Bolt & White Flare|Unova Mini Tin'],msrp:9.99};
